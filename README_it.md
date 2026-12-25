@@ -23,6 +23,12 @@ Un tema retrowave per Obsidian, pensato per chi passa molte ore davanti allo sch
 - **Gli effetti si accendono solo se vuoi.** Niente lampeggia o brilla finché non lo attivi.
 - **Pensato per chi programma.** Titoli monospace, prefissi `#` facoltativi, blocchi di codice con bordo neon, barra di stato in monospace.
 
+## Novità della 1.3.2
+
+- I checkbox personalizzati hanno di nuovo un colore per ogni stato, invece di usare tutti l'accento principale.
+- I link hanno solo la sottolineatura tratteggiata, senza quella continua di Obsidian.
+- Con **Callouts → Colors from palette** attivo, anche le icone prendono il colore della palette.
+
 ## Novità della 1.3.1
 
 - L'intestazione *Tinted band* delle tabelle ora copre tutte le colonne. Se preferivi la banda a colonne alterne, attiva **Style Settings → Tables → Alternating header columns**.

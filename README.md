@@ -23,6 +23,12 @@ A retrowave theme for Obsidian, tuned for long hours at the screen: deep indigo 
 - **Effects are opt-in.** Nothing blinks or glows unless you turn it on.
 - **Built for programmers.** Monospace headings, optional `#` prefixes, code blocks with a neon edge, a monospace status bar.
 
+## What's new in 1.3.2
+
+- Custom checkboxes show a color for each state again, instead of all using the main accent.
+- Links have only the dashed underline, without Obsidian's solid one on top.
+- With **Callouts → Colors from palette** on, icons take the palette color too.
+
 ## What's new in 1.3.1
 
 - The *Tinted band* table header now covers every column. If you liked the band on every other column, turn on **Style Settings → Tables → Alternating header columns**.
