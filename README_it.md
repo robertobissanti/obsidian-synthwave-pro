@@ -2,64 +2,79 @@
 
 [English](README.md) • [Italiano](README_it.md)
 
-Tema Obsidian con vibe **VaporWave / RetroWave**, pensato per chi passa molte ore davanti allo schermo: programmatori, ingegneri, lettori intensivi.
+Un tema retrowave per Obsidian, pensato per chi passa molte ore davanti allo schermo: sfondi indaco profondo, testo bianco caldo e neon solo dove serve a orientarsi.
 
-![Synthwave Pro — palette Synthwave](background.png)
+![Synthwave Pro](screenshots/cover.png)
 
-![Synthwave Pro — palette Tokyo Night](background2.png)
+## In breve
+
+- **8 palette**, tutte in versione scura e chiara: Synthwave, Outrun, Miami, Tokyo Night, Soft Reading e Catppuccin Frappé, Macchiato e Mocha (Latte in modalità chiara).
+- **Tre stili di testo**: Classic (titoli monospace), Clean (niente monospace) e Terminal, dove ogni riga della nota sta su una griglia monospace fissa.
+- **Titoli compatti**: titoli grandi quanto il testo, con una banda colorata, per chi preferisce note dense.
+- **Stili per le intestazioni delle tabelle** (novità della 1.3.0): banda tinta, linea neon o terminale tratteggiato, con righe alternate e colore a scelta.
+- **5 stili di callout** e circa **50 stati di checkbox** personalizzati con icone Lucide.
+- **Effetti retro** (bagliore neon, griglia prospettica, scanline CRT), tutti spenti di default.
+- **Tutto si regola** da [Style Settings](https://github.com/mgmeyers/obsidian-style-settings). Nessun font o immagine remota: il tema funziona anche offline.
 
 ## Filosofia
 
-- **Mai nero puro / mai bianco puro** — sfondo indaco profondo, testo bianco-caldo.
-- **Neon usato con parsimonia** — accenti riservati a heading, link, focus, syntax highlighting. Il body resta calmo.
-- **Contrasto WCAG AA** sul testo principale.
-- **Effetti retro opzionali** (glow, griglia prospettica, scanline CRT): tutti disattivati di default, attivabili da Style Settings.
-- **Vibe da programmazione**: heading monospace di default, prefissi `#`, `##` davanti ai titoli, code block con bordo neon, status bar in monospaced. Lo stile di testo **Terminal** mette ogni riga delle note su una griglia monospace fissa, come in una finestra di terminale.
+- **Mai nero puro, mai bianco puro.** Sfondo indaco profondo, testo bianco caldo.
+- **Neon con parsimonia.** Gli accenti vanno a titoli, link, focus ed evidenziazione del codice. Il testo resta calmo, con contrasto WCAG AA.
+- **Gli effetti si accendono solo se vuoi.** Niente lampeggia o brilla finché non lo attivi.
+- **Pensato per chi programma.** Titoli monospace, prefissi `#` facoltativi, blocchi di codice con bordo neon, barra di stato in monospace.
+
+## Novità della 1.3.0
+
+- Nuova sezione **Style Settings → Tables**:
+  - **Header style**: *Tinted band* (default), *Labels with neon line* o *Dashed terminal*.
+  - **Color**: il colore predefinito dello stile, uno dei quattro accenti della palette o un colore personalizzato.
+  - **Band intensity** per la banda tinta e **Zebra rows** per tutti gli stili.
+- Il contatore dei risultati di Dataview nell'intestazione cambia aspetto con lo stile: badge, `· 7` oppure `[7]`.
+- Con lo stile di testo Terminal le linee delle tabelle non aggiungono altezza, quindi la griglia delle righe resta allineata.
+- Nuova copertina e nuove immagini della galleria.
 
 ## Installazione
 
-1. Settings → Appearance → Themes → **Manage**, cerca **Synthwave Pro**, poi **Install and use**
-2. Installa il plugin [Style Settings](https://github.com/mgmeyers/obsidian-style-settings)
-3. Apri Settings → Style Settings → Synthwave Pro
+1. Settings → Appearance → Themes → **Manage**, cerca **Synthwave Pro**, poi **Install and use**.
+2. Installa il plugin [Style Settings](https://github.com/mgmeyers/obsidian-style-settings).
+3. Apri Settings → Style Settings → **Synthwave Pro**.
 
-Installazione manuale: copia `manifest.json` e `theme.css` in `<vault>/.obsidian/themes/Synthwave Pro/`, poi seleziona il tema in Settings → Appearance.
+Installazione manuale: copia `manifest.json` e `theme.css` in `<vault>/.obsidian/themes/Synthwave Pro/`, poi scegli il tema in Settings → Appearance.
 
-Richiede **Obsidian 1.13 o successivo** (dalla 1.13 i colori dei callout hanno un formato diverso). Il tema usa anche `color-mix()`, che richiede un installer di Obsidian recente (Chromium 111 o successivo). Se i colori sembrano sbagliati, scarica l'ultimo installer da obsidian.md.
+**Requisiti:** Obsidian 1.13 o successivo (dalla 1.13 i colori dei callout hanno un formato diverso). Il tema usa `color-mix()`, che richiede un installer di Obsidian recente (Chromium 111 o successivo). Se i colori sembrano sbagliati, scarica l'ultimo installer da obsidian.md.
 
-## Varianti (Style Settings)
+## Style Settings
 
 | Sezione | Opzioni |
 |---|---|
-| **Palette** | Synthwave (default) · Outrun · Miami · Tokyo Night · Soft Reading · Catppuccin Frappé, Macchiato, Mocha (Latte in light mode) · profondità dello sfondo (Deep · Medium · Soft) |
-| **Typography** | Stile del testo: Classic (heading monospace) · Clean · Terminal (tutto monospace su una griglia di righe fissa) · font del testo e monospace · interlinea · peso del grassetto · larghezza di lettura |
-| **Headings** | Large o Compact (dimensione del testo, grassetto, colorati, con banda di sfondo) · `#` prima degli heading · dimensione degli heading · scala tra i livelli · interlinea · spazio sopra · peso · colore e intensità della banda |
-| **Images** | Attenuazione delle immagini in dark mode · luminosità |
-| **Effects** | Neon glow · retro grid · CRT scanlines (tutti off di default) |
-| **Callouts** | Stile (Thin border · Flat · Left bar · Neon · Dashed monospace) · colori dalla palette · titolo · icone nascoste · raggio · intensità dello sfondo |
-| **Advanced** | Sostituire la dimensione del font di Obsidian · colori personalizzati sopra la palette (accenti, sfondi, testo, heading, link, tag, evidenziazione) |
+| **Palette** | Synthwave (default) · Outrun · Miami · Tokyo Night · Soft Reading · Catppuccin Frappé, Macchiato, Mocha (Latte in modalità chiara) · profondità dello sfondo (Deep · Medium · Soft) |
+| **Typography** | Stile del testo: Classic (titoli monospace) · Clean · Terminal (tutto monospace su una griglia di righe fissa) · font del testo e monospace · interlinea · peso del grassetto · larghezza di lettura |
+| **Headings** | Large o Compact (grandi quanto il testo, in grassetto, colorati, con banda di sfondo) · `#` prima dei titoli · dimensione · scala tra i livelli · interlinea · spazio sopra · peso · colore e intensità della banda |
+| **Tables** | Stile dell'intestazione (Tinted band · Labels with neon line · Dashed terminal) · colore (predefinito dello stile, accenti 1-4, personalizzato) · intensità della banda · righe alternate |
+| **Images** | Attenuazione delle immagini in modalità scura · luminosità |
+| **Effects** | Neon glow · retro grid · CRT scanlines (tutti spenti di default) |
+| **Callouts** | Stile (Thin border · Flat · Left bar · Neon · Dashed monospace) · colori dalla palette · titolo · icone nascoste · raggio degli angoli · intensità dello sfondo |
+| **Advanced** | Sostituire la dimensione del font di Obsidian · colori personalizzati sopra la palette (accenti, sfondi, testo, titoli, link, tag, evidenziazione) |
 
-### Suggerimenti d'uso
+Le opzioni che non hanno effetto con le scelte correnti vengono nascoste dal pannello.
 
-- **Sessioni di codice lunghe** → palette `Tokyo Night` o `Soft Reading`, glow off, depth medium.
-- **Vibe massima retrowave** → `Synthwave` + grid on + glow on (occhio al mal di testa dopo un'ora).
-- **Lettura prolungata di note** → `Soft Reading`, line-height 1.7, stile del testo Clean.
+### Ricette
 
-### Aggiornare dalla 1.0.x
+- **Lunghe sessioni di codice:** `Tokyo Night` o `Soft Reading`, glow spento, profondità Medium.
+- **Lettura prolungata:** `Soft Reading`, interlinea 1.7, stile del testo Clean.
+- **Quaderno da terminale:** stile del testo Terminal, titoli Compact, tabelle Dashed terminal.
+- **Retrowave al massimo:** `Synthwave` con griglia e glow accesi (occhio al mal di testa dopo un'ora).
 
-Il vecchio interruttore "Monospace headings" ora è **Typography → Text style**. Classic (il default) mantiene gli heading monospace. Se avevi spento gli heading monospace, scegli **Clean**.
+## Galleria
 
-## Struttura
+![Stili delle intestazioni delle tabelle](screenshots/tables.png)
 
-```
-obsidian-synthwave-pro/
-├── manifest.json
-├── theme.css
-├── background.png      (screenshot, palette Synthwave)
-├── background2.png     (screenshot, palette Tokyo Night)
-├── LICENSE
-├── README.md
-└── README_it.md
-```
+![Palette](screenshots/palettes.png)
+
+## Aggiornare
+
+- **Dalla 1.2.x:** le tabelle ora hanno di default l'intestazione Tinted band. Puoi scegliere un altro stile, o un altro colore, in Style Settings → Tables.
+- **Dalla 1.0.x:** il vecchio interruttore "Monospace headings" ora è **Typography → Text style**. Classic (il default) mantiene i titoli monospace. Se avevi spento i titoli monospace, scegli **Clean**.
 
 ## Anteprima Callout & checkbox
 
