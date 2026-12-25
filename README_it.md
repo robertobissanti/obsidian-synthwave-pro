@@ -9,12 +9,12 @@ Un tema retrowave per Obsidian, pensato per chi passa molte ore davanti allo sch
 ## In breve
 
 - **8 palette**, tutte in versione scura e chiara: Synthwave, Outrun, Miami, Tokyo Night, Soft Reading e Catppuccin Frappé, Macchiato e Mocha (Latte in modalità chiara).
-- **Tre stili di testo**: Classic (titoli monospace), Clean (niente monospace) e Terminal, dove ogni riga della nota sta su una griglia monospace fissa.
+- **Tre stili di testo**: Classic (titoli monospace), Clean (niente titoli monospace) e Terminal, dove ogni riga della nota sta su una griglia monospace fissa.
 - **Titoli compatti**: titoli grandi quanto il testo, con una banda colorata, per chi preferisce note dense.
-- **Stili per le intestazioni delle tabelle** (novità della 1.3.0): banda tinta, linea neon o terminale tratteggiato, con righe alternate e colore a scelta.
+- **Stili per le intestazioni delle tabelle** (novità della 1.3.0): banda colorata, linea neon o terminale tratteggiato, con righe alternate e colore a scelta.
 - **5 stili di callout** e circa **50 stati di checkbox** personalizzati con icone Lucide.
-- **Effetti retro** (bagliore neon, griglia prospettica, scanline CRT), tutti spenti di default.
-- **Tutto si regola** da [Style Settings](https://github.com/mgmeyers/obsidian-style-settings). Nessun font o immagine remota: il tema funziona anche offline.
+- **Effetti retrò** (bagliore neon, griglia retrò, scanline CRT), tutti spenti di default.
+- **Tutto si regola** da [Style Settings](https://github.com/mgmeyers/obsidian-style-settings). Nessun font remoto e nessuna immagine remota: il tema funziona anche offline.
 
 ## Filosofia
 
@@ -23,19 +23,26 @@ Un tema retrowave per Obsidian, pensato per chi passa molte ore davanti allo sch
 - **Gli effetti si accendono solo se vuoi.** Niente lampeggia o brilla finché non lo attivi.
 - **Pensato per chi programma.** Titoli monospace, prefissi `#` facoltativi, blocchi di codice con bordo neon, barra di stato in monospace.
 
+## Novità della 1.3.1
+
+- L'intestazione *Tinted band* delle tabelle ora copre tutte le colonne. Se preferivi la banda a colonne alterne, attiva **Style Settings → Tables → Alternating header columns**.
+- Con lo stile di testo Terminal, l'intestazione *Tinted band* ora ha anche il bordo superiore.
+- Descrizioni più chiare in Style Settings.
+- Nuova copertina e più schermate.
+
 ## Novità della 1.3.0
 
 - Nuova sezione **Style Settings → Tables**:
   - **Header style**: *Tinted band* (default), *Labels with neon line* o *Dashed terminal*.
   - **Color**: il colore predefinito dello stile, uno dei quattro accenti della palette o un colore personalizzato.
-  - **Band intensity** per la banda tinta e **Zebra rows** per tutti gli stili.
+  - **Band intensity** per la banda colorata e **Zebra rows** per tutti gli stili.
 - Il contatore dei risultati di Dataview nell'intestazione cambia aspetto con lo stile: badge, `· 7` oppure `[7]`.
 - Con lo stile di testo Terminal le linee delle tabelle non aggiungono altezza, quindi la griglia delle righe resta allineata.
 - Nuova copertina e nuove immagini della galleria.
 
 ## Installazione
 
-1. Settings → Appearance → Themes → **Manage**, cerca **Synthwave Pro**, poi **Install and use**.
+1. Apri Settings → Appearance → Themes → **Manage**, cerca **Synthwave Pro**, poi fai clic su **Install and use**.
 2. Installa il plugin [Style Settings](https://github.com/mgmeyers/obsidian-style-settings).
 3. Apri Settings → Style Settings → **Synthwave Pro**.
 
@@ -48,145 +55,167 @@ Installazione manuale: copia `manifest.json` e `theme.css` in `<vault>/.obsidian
 | Sezione | Opzioni |
 |---|---|
 | **Palette** | Synthwave (default) · Outrun · Miami · Tokyo Night · Soft Reading · Catppuccin Frappé, Macchiato, Mocha (Latte in modalità chiara) · profondità dello sfondo (Deep · Medium · Soft) |
-| **Typography** | Stile del testo: Classic (titoli monospace) · Clean · Terminal (tutto monospace su una griglia di righe fissa) · font del testo e monospace · interlinea · peso del grassetto · larghezza di lettura |
+| **Typography** | Stile di testo: Classic (titoli monospace), Clean o Terminal (tutto monospace su una griglia di righe fissa) · font del testo e monospace · interlinea · peso del grassetto · larghezza di lettura |
 | **Headings** | Large o Compact (grandi quanto il testo, in grassetto, colorati, con banda di sfondo) · `#` prima dei titoli · dimensione · scala tra i livelli · interlinea · spazio sopra · peso · colore e intensità della banda |
-| **Tables** | Stile dell'intestazione (Tinted band · Labels with neon line · Dashed terminal) · colore (predefinito dello stile, accenti 1-4, personalizzato) · intensità della banda · righe alternate |
+| **Tables** | Stile dell'intestazione (Tinted band · Labels with neon line · Dashed terminal) · colore (predefinito dello stile, accenti 1-4, personalizzato) · intensità della banda · colonne alternate nell'intestazione · righe alternate |
 | **Images** | Attenuazione delle immagini in modalità scura · luminosità |
 | **Effects** | Neon glow · retro grid · CRT scanlines (tutti spenti di default) |
-| **Callouts** | Stile (Thin border · Flat · Left bar · Neon · Dashed monospace) · colori dalla palette · titolo · icone nascoste · raggio degli angoli · intensità dello sfondo |
-| **Advanced** | Sostituire la dimensione del font di Obsidian · colori personalizzati sopra la palette (accenti, sfondi, testo, titoli, link, tag, evidenziazione) |
+| **Callouts** | Stile (Thin border · Flat · Left bar · Neon · Dashed monospace) · colori dalla palette · stile del titolo · icone nascoste · raggio degli angoli · intensità dello sfondo |
+| **Advanced** | Dimensione del font indipendente da quella di Obsidian · colori personalizzati al posto di quelli della palette (accenti, sfondi, testo, titoli, link, tag, evidenziazione) |
 
 Le opzioni che non hanno effetto con le scelte correnti vengono nascoste dal pannello.
 
 ### Ricette
 
 - **Lunghe sessioni di codice:** `Tokyo Night` o `Soft Reading`, glow spento, profondità Medium.
-- **Lettura prolungata:** `Soft Reading`, interlinea 1.7, stile del testo Clean.
-- **Quaderno da terminale:** stile del testo Terminal, titoli Compact, tabelle Dashed terminal.
+- **Lettura prolungata:** `Soft Reading`, interlinea 1.7, stile di testo Clean.
+- **Quaderno da terminale:** stile di testo Terminal, titoli Compact, tabelle Dashed terminal.
 - **Retrowave al massimo:** `Synthwave` con griglia e glow accesi (occhio al mal di testa dopo un'ora).
 
 ## Galleria
 
-![Stili delle intestazioni delle tabelle](screenshots/tables.png)
+### Palette
 
-![Palette](screenshots/palettes.png)
+![Le otto palette in modalità scura e quattro in modalità chiara](screenshots/palettes.png)
+
+### Modalità chiara
+
+![Una nota con la palette Synthwave in modalità chiara](screenshots/light.png)
+
+### Stile di testo Terminal
+
+Stile di testo Terminal, titoli Compact, tabelle Dashed terminal e callout Dashed monospace.
+
+![Una nota con lo stile di testo Terminal, con ogni riga su una griglia monospace](screenshots/terminal.png)
+
+### Tabelle
+
+![Gli stili delle intestazioni con gli stili di testo Classic e Terminal](screenshots/tables.png)
+
+### Callout
+
+![I cinque stili di callout, più uno con i colori della palette](screenshots/callouts.png)
+
+### Checkbox
+
+![Tutti gli stati dei checkbox personalizzati con i rispettivi marker](screenshots/checkboxes.png)
 
 ## Aggiornare
 
 - **Dalla 1.2.x:** le tabelle ora hanno di default l'intestazione Tinted band. Puoi scegliere un altro stile, o un altro colore, in Style Settings → Tables.
-- **Dalla 1.0.x:** il vecchio interruttore "Monospace headings" ora è **Typography → Text style**. Classic (il default) mantiene i titoli monospace. Se avevi spento i titoli monospace, scegli **Clean**.
+- **Dalla 1.0.x:** il vecchio interruttore "Monospace headings" ora è **Typography → Text style**. Classic (il default) mantiene i titoli monospace. Se avevi disattivato i titoli monospace, scegli **Clean**.
 
-## Anteprima Callout & checkbox
+## Anteprima di callout e checkbox
 
-> I blocchi seguenti vengono renderizzati con lo stile completo **solo in Obsidian**. GitHub renderizza un sottoinsieme dei callout (NOTE / TIP / IMPORTANT / WARNING / CAUTION) e mostra i marker custom delle task come checkbox grezzi.
+> I blocchi seguenti vengono renderizzati con lo stile completo **solo in Obsidian**. GitHub renderizza un sottoinsieme dei callout (NOTE / TIP / IMPORTANT / WARNING / CAUTION) e mostra i marker personalizzati dei task come semplici checkbox.
 
 ### Callout
 
-> [!NOTE] Nota Standard
+> [!NOTE] Nota standard
 > Blocco predefinito. Utile per informazioni generali che non richiedono attenzione particolare.
-> Syntax: `> [!NOTE]`
+> Sintassi: `> [!NOTE]`
 
-> [!TIP] Consiglio Utile
+> [!TIP] Consiglio utile
 > Usa i callout per organizzare visivamente le tue note. Puoi annidarne uno dentro l'altro.
-> Syntax: `> [!TIP]`
+> Sintassi: `> [!TIP]`
 
 > [!IMPORTANT] Importante
 > Queste informazioni sono cruciali per comprendere il contesto successivo.
-> Syntax: `> [!IMPORTANT]`
+> Sintassi: `> [!IMPORTANT]`
 
 > [!WARNING] Attenzione
 > Fai attenzione a questo dettaglio. Potrebbe causare confusione se ignorato.
-> Syntax: `> [!WARNING]`
+> Sintassi: `> [!WARNING]`
 
 > [!CAUTION] Cautela
 > Procedi con estrema cautela. Un'azione errata qui potrebbe portare a perdita di dati o errori gravi.
-> Syntax: `> [!CAUTION]`
+> Sintassi: `> [!CAUTION]`
 
 > [!ABSTRACT] Riepilogo
 > Ideale per i sommari. `[!SUMMARY]` è un alias.
-> Syntax: `> [!ABSTRACT]` o `> [!SUMMARY]`
+> Sintassi: `> [!ABSTRACT]` o `> [!SUMMARY]`
 
 > [!INFO] Informazioni
 > Dettagli tecnici o dati aggiuntivi.
-> Syntax: `> [!INFO]`
+> Sintassi: `> [!INFO]`
 
 > [!QUOTE] Citazione
 > "Il miglior modo per predire il futuro è crearlo."
-> Syntax: `> [!QUOTE]`
+> Sintassi: `> [!QUOTE]`
 
-> [!SUCCESS] Operazione Riuscita
+> [!SUCCESS] Operazione riuscita
 > Un processo è stato completato con successo o un'ipotesi verificata.
-> Syntax: `> [!SUCCESS]`
+> Sintassi: `> [!SUCCESS]`
 
 > [!QUESTION] Domanda
 > Domanda aperta evidenziata come tale.
-> Syntax: `> [!QUESTION]`
+> Sintassi: `> [!QUESTION]`
 
 > [!FAILURE] Errore
 > Qualcosa non ha funzionato come previsto o un test è fallito.
-> Syntax: `> [!FAILURE]`
+> Sintassi: `> [!FAILURE]`
 
 > [!DANGER] Pericolo
 > Rischio elevato. Usa questo blocco solo per avvertimenti critici.
-> Syntax: `> [!DANGER]`
+> Sintassi: `> [!DANGER]`
 
-> [!BUG] Bug Segnalato
-> Per tracciare errori noti nel codice o software.
-> Syntax: `> [!BUG]`
+> [!BUG] Bug segnalato
+> Per tracciare errori noti nel codice o nel software.
+> Sintassi: `> [!BUG]`
 
-> [!EXAMPLE] Esempio Pratico
+> [!EXAMPLE] Esempio pratico
 > 1. Inizia con `> [!TIPO]`
 > 2. Aggiungi il testo nelle righe successive.
-> Syntax: `> [!EXAMPLE]`
+> Sintassi: `> [!EXAMPLE]`
 
-#### Callout Collassabile
+#### Callout richiudibile
 
-Aggiungi un `-` dopo il tipo per rendere il blocco collassato di default.
+Aggiungi un `-` dopo il tipo per mostrare il blocco chiuso di default.
 
 > [!TIP]- Clicca per espandere
 > Contenuto nascosto finché non clicchi sul titolo.
-> Syntax: `> [!TIP]-`
+> Sintassi: `> [!TIP]-`
 
-### Custom Checkbox
+### Checkbox personalizzati
 
-#### Stati Base
+#### Stati base
 - [ ] Task da fare (default) `[ ]`
 - [x] Task completato `[x]`
 - [X] Task completato (maiuscolo) `[X]`
 - [-] Task annullato / N/A `[-]`
 
-#### Priorità e Urgenza
+#### Priorità e urgenza
 - [!] **URGENTE** — azione immediata `[!]`
 - [>] Task delegato `[>]`
 - [<] Task rimandato / schedulato `[<]`
 - [/] In corso di svolgimento `[/]`
 
-#### Idee e Creatività
+#### Idee e creatività
 - [*] Idea brillante / preferito `[*]`
 - [l] Insight / lampadina `[l]`
 - [B] Brainstorming `[B]`
 - [Y] Riflessione / pensiero `[Y]`
 
-#### Dubbi e Verifiche
+#### Dubbi e verifiche
 - [?] Dubbio da chiarire `[?]`
 - [w] Da revisionare `[w]`
 - [V] Verificato `[V]`
 
-#### Sviluppo e Tecnica
+#### Sviluppo e tecnica
 - [b] Bug da risolvere `[b]`
 - [f] Feature richiesta / bandiera `[f]`
 - [k] Chiave / password / critico `[k]`
 - [S] Sicuro / bloccato `[S]`
 - [c] Cloud / sync `[c]`
 
-#### Organizzazione e Tempo
+#### Organizzazione e tempo
 - [t] Target / obiettivo `[t]`
 - [D] Scadenza / data `[D]`
 - [O] Tempo stimato `[O]`
 - [z] In pausa / snooze `[z]`
 - [R] Da aggiornare / refresh `[R]`
 
-#### Comunicazione e Info
+#### Comunicazione e info
 - [i] Informazione generale `[i]`
 - [n] Nota numerica `[n]`
 - [Q] Discussione aperta `[Q]`
@@ -200,7 +229,7 @@ Aggiungi un `-` dopo il tipo per rendere il blocco collassato di default.
 - [E] Link esterno / web `[E]`
 - [F] Hot / trending `[F]`
 - [H] Home / principale `[H]`
-- [J] Celebrazione `[J]`
+- [J] Festeggiamento `[J]`
 - [K] Strumento `[K]`
 - [L] Lettura / studio `[L]`
 - [M] Finanza / costo `[M]`
@@ -227,7 +256,7 @@ Issue, idee e PR sono benvenute su [github.com/robertobissanti/obsidian-synthwav
 
 ## Licenza
 
-[MIT](LICENSE) — usa, fork, modifica.
+[MIT](LICENSE) — usalo, modificalo, fanne un fork.
 
 ### Crediti
 
@@ -237,4 +266,4 @@ Issue, idee e PR sono benvenute su [github.com/robertobissanti/obsidian-synthwav
 
 ### Asset di terze parti
 
-- **[Lucide](https://lucide.dev)** icons (licenza ISC) — usate per i glifi dei checkbox custom.
+- Icone **[Lucide](https://lucide.dev)** (licenza ISC) — usate per i glifi dei checkbox personalizzati.

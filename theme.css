@@ -17,7 +17,7 @@ settings:
   -
     id: swp-sec-palette
     title: Palette
-    description: Colors of the theme. To change single colors, see Advanced.
+    description: Colors of the theme. To change individual colors, see Advanced.
     type: heading
     level: 2
     collapsed: false
@@ -91,7 +91,7 @@ settings:
         label: Classic (monospace headings, normal text)
         value: swp-style-classic
       -
-        label: Clean (no monospace)
+        label: Clean (normal headings and text)
         value: swp-style-clean
       -
         label: Terminal (everything monospace, fixed line grid)
@@ -100,7 +100,7 @@ settings:
   -
     id: swp-font-text
     title: Text font
-    description: Font names separated by commas. With Text style Terminal it is used only for the interface.
+    description: Font names separated by commas. With the Terminal text style, it is used only for the interface.
     type: variable-text
     quotes: false
     default: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif
@@ -153,7 +153,7 @@ settings:
   -
     id: swp-heading-style
     title: Heading style
-    description: Compact makes headings as big as the text, bold and colored, with their # marks on a background band. Pairs well with the Terminal text style.
+    description: Compact sets headings at text size, bold and colored, with their # marks on a background band. Pairs well with the Terminal text style.
     type: class-select
     default: swp-headings-large
     allowEmpty: false
@@ -185,7 +185,7 @@ settings:
   -
     id: swp-heading-ratio
     title: Size step between levels
-    description: "How much bigger each level is than the next one. 1.125 is Obsidian's default, 1.25 makes H1 about three times the text. Ignored with Compact headings and in Terminal."
+    description: "How much bigger each level is than the next one. 1.125 is Obsidian's default; 1.25 makes H1 about three times the text size. Ignored with Compact headings and in Terminal."
     type: variable-number-slider
     default: 1.125
     min: 1
@@ -243,7 +243,7 @@ settings:
   -
     id: swp-heading-band-strength
     title: Band intensity
-    description: Compact headings with tinted band.
+    description: Compact headings with a tinted band only.
     type: variable-number-slider
     default: 14
     format: '%'
@@ -254,7 +254,7 @@ settings:
   -
     id: swp-heading-band-color
     title: Custom band color
-    description: Compact headings with custom band color.
+    description: Compact headings with a custom band color only.
     type: variable-themed-color
     format: hex
     default-dark: '#2a1f4a'
@@ -271,7 +271,7 @@ settings:
   -
     id: swp-dim-images
     title: Dim images
-    description: Dark mode only. Hover an image to see it at full brightness. Shows the brightness slider.
+    description: Dark mode only. Hover over an image to see it at full brightness. When on, the Image brightness slider appears.
     type: class-toggle
     default: false
 
@@ -310,7 +310,7 @@ settings:
   -
     id: swp-scanlines
     title: CRT scanlines
-    description: Moving horizontal lines over the window. Not shown on full-screen images and dialogs.
+    description: Moving horizontal lines over the window. Not shown on full-screen images or dialogs.
     type: class-toggle
     default: false
 
@@ -324,7 +324,7 @@ settings:
   -
     id: swp-table-style
     title: Header style
-    description: How the first row of tables (also Dataview tables) is drawn.
+    description: How the first row of tables (including Dataview tables) is drawn.
     type: class-select
     default: swp-table-band
     allowEmpty: false
@@ -342,7 +342,7 @@ settings:
   -
     id: swp-table-color
     title: Color
-    description: Color of the header text, line and band. The accent colors change with the palette.
+    description: Color of the header text, line, band and zebra rows. The accent colors change with the palette.
     type: class-select
     default: swp-table-c-auto
     allowEmpty: false
@@ -386,6 +386,13 @@ settings:
     step: 1
 
   -
+    id: swp-table-alt-columns
+    title: Alternating header columns
+    description: Shows the header band on every other column only.
+    type: class-toggle
+    default: false
+
+  -
     id: swp-table-zebra
     title: Zebra rows
     description: Tints every other row with the table color.
@@ -425,7 +432,7 @@ settings:
   -
     id: swp-callout-palette
     title: Colors from palette
-    description: Use the palette colors instead of the standard Obsidian ones.
+    description: Uses the palette colors instead of Obsidian's default ones.
     type: class-toggle
     default: false
 
@@ -499,7 +506,7 @@ settings:
   -
     id: swp-custom-colors
     title: Custom colors
-    description: When on, the color pickers appear; each color you change replaces the palette one. Turn off to go back to the pure palette.
+    description: When on, the color pickers appear; each color you change replaces the palette color. Turn off to restore the original palette.
     type: class-toggle
     default: false
 
@@ -2028,14 +2035,23 @@ body.swp-table-c-custom { --swp-table-c: var(--swp-table-custom-color, var(--swp
 
 /* --- Tinted band (default) --- */
 body:not(.swp-table-neon, .swp-table-dashed) .markdown-rendered th {
-  background-color: color-mix(in srgb, var(--swp-table-c) var(--swp-table-band-strength), var(--background-primary));
+  --swp-table-band: color-mix(in srgb, var(--swp-table-c) var(--swp-table-band-strength), var(--background-primary));
+  --swp-table-edge: color-mix(in srgb, var(--swp-table-c) 35%, var(--table-border-color, var(--swp-line)));
+  /* Obsidian paints even header columns with this variable, over the band */
+  --table-column-alt-background: var(--swp-table-band);
+  background-color: var(--swp-table-band);
   color: var(--swp-table-c);
   font-weight: 700;
-  border-color: color-mix(in srgb, var(--swp-table-c) 35%, var(--table-border-color, var(--swp-line)));
+  border-color: var(--swp-table-edge);
   border-bottom-color: var(--swp-table-c);
 }
+body.swp-table-alt-columns .markdown-rendered th {
+  --table-column-alt-background: transparent;
+}
 body.swp-style-terminal:not(.swp-table-neon, .swp-table-dashed) .markdown-rendered th {
-  background-image: linear-gradient(to top, var(--swp-table-c) 1px, transparent 1px);
+  background-image:
+    linear-gradient(to top, var(--swp-table-c) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--swp-table-edge) 1px, transparent 1px);
 }
 body:not(.swp-table-neon, .swp-table-dashed) .markdown-rendered th .dataview.small-text {
   display: inline-block;
@@ -2151,7 +2167,7 @@ body:not(.swp-compact-headings) .setting-item:is([data-id="swp-heading-band"], [
 body:not(.swp-band-tinted) .setting-item[data-id="swp-heading-band-strength"],
 body:not(.swp-band-custom) .setting-item[data-id="swp-heading-band-color"],
 /* table options that only apply to some choices */
-body:not(.swp-table-band) .setting-item[data-id="swp-table-band-strength"],
+body:not(.swp-table-band) .setting-item:is([data-id="swp-table-band-strength"], [data-id="swp-table-alt-columns"]),
 body:not(.swp-table-c-custom) .setting-item[data-id="swp-table-custom-color"],
 /* brightness only when dimming is on */
 body:not(.swp-dim-images) .setting-item[data-id="swp-image-dim"],

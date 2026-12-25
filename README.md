@@ -9,11 +9,11 @@ A retrowave theme for Obsidian, tuned for long hours at the screen: deep indigo 
 ## Highlights
 
 - **8 palettes**, each in dark and light: Synthwave, Outrun, Miami, Tokyo Night, Soft Reading and Catppuccin Frappé, Macchiato and Mocha (Latte in light mode).
-- **Three text styles**: Classic (monospace headings), Clean (no monospace) and Terminal, where every line of a note sits on a fixed monospace grid.
+- **Three text styles**: Classic (monospace headings), Clean (no monospace headings) and Terminal, where every line of a note sits on a fixed monospace grid.
 - **Compact headings**: text-size headings with a colored band, if you prefer dense notes.
-- **Table header styles** (new in 1.3.0): tinted band, neon line or dashed terminal, with zebra rows and your own color.
+- **Table header styles** (new in 1.3.0): tinted band, labels with neon line or dashed terminal, with optional zebra rows and a choice of colors.
 - **5 callout styles** and about **50 custom checkbox states** with Lucide icons.
-- **Retro effects** (neon glow, perspective grid, CRT scanlines), all off by default.
+- **Retro effects** (neon glow, retro grid, CRT scanlines), all off by default.
 - **Everything is a setting** in [Style Settings](https://github.com/mgmeyers/obsidian-style-settings). No remote fonts or images: the theme works offline.
 
 ## Philosophy
@@ -23,6 +23,13 @@ A retrowave theme for Obsidian, tuned for long hours at the screen: deep indigo 
 - **Effects are opt-in.** Nothing blinks or glows unless you turn it on.
 - **Built for programmers.** Monospace headings, optional `#` prefixes, code blocks with a neon edge, a monospace status bar.
 
+## What's new in 1.3.1
+
+- The *Tinted band* table header now covers every column. If you liked the band on every other column, turn on **Style Settings → Tables → Alternating header columns**.
+- In the Terminal text style, the *Tinted band* header now has its top border.
+- Clearer descriptions in Style Settings.
+- New cover and more screenshots.
+
 ## What's new in 1.3.0
 
 - New **Style Settings → Tables** section:
@@ -30,12 +37,12 @@ A retrowave theme for Obsidian, tuned for long hours at the screen: deep indigo 
   - **Color**: each style's default, one of the four palette accents, or a custom color.
   - **Band intensity** for the tinted band, and **Zebra rows** for every style.
 - The Dataview result count in table headers is restyled to match: a badge, `· 7` or `[7]`.
-- In the Terminal text style, table lines are drawn without adding height, so the line grid stays aligned.
+- In the Terminal text style, table borders are drawn without adding height, so the line grid stays aligned.
 - New cover and gallery screenshots.
 
 ## Installation
 
-1. Settings → Appearance → Themes → **Manage**, search for **Synthwave Pro**, then **Install and use**.
+1. Open Settings → Appearance → Themes → **Manage**, search for **Synthwave Pro**, then click **Install and use**.
 2. Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
 3. Open Settings → Style Settings → **Synthwave Pro**.
 
@@ -48,9 +55,9 @@ Manual install: copy `manifest.json` and `theme.css` into `<vault>/.obsidian/the
 | Section | Options |
 |---|---|
 | **Palette** | Synthwave (default) · Outrun · Miami · Tokyo Night · Soft Reading · Catppuccin Frappé, Macchiato, Mocha (Latte in light mode) · background depth (Deep · Medium · Soft) |
-| **Typography** | Text style: Classic (monospace headings) · Clean · Terminal (all monospace on a fixed line grid) · text and monospace fonts · line height · bold weight · readable line width |
+| **Typography** | Text style: Classic (monospace headings), Clean or Terminal (all monospace on a fixed line grid) · text and monospace fonts · line height · bold weight · readable line width |
 | **Headings** | Large or Compact (text size, bold, colored, with a background band) · `#` before headings · heading size · size step between levels · line height · space above · weight · band color and intensity |
-| **Tables** | Header style (Tinted band · Labels with neon line · Dashed terminal) · color (style default, accents 1-4, custom) · band intensity · zebra rows |
+| **Tables** | Header style (Tinted band · Labels with neon line · Dashed terminal) · color (style default, accents 1-4, custom) · band intensity · alternating header columns · zebra rows |
 | **Images** | Dim images in dark mode · brightness |
 | **Effects** | Neon glow · retro grid · CRT scanlines (all off by default) |
 | **Callouts** | Style (Thin border · Flat · Left bar · Neon · Dashed monospace) · palette colors · title · hide icons · corner radius · background intensity |
@@ -67,9 +74,31 @@ Options that have no effect with your current choices are hidden from the panel.
 
 ## Gallery
 
-![Table header styles](screenshots/tables.png)
+### Palettes
 
-![Palettes](screenshots/palettes.png)
+![The eight palettes in dark mode and four of them in light mode](screenshots/palettes.png)
+
+### Light mode
+
+![A note with the Synthwave palette in light mode](screenshots/light.png)
+
+### Terminal text style
+
+Text style Terminal, Compact headings, Dashed terminal tables and Dashed monospace callouts.
+
+![A note in the Terminal text style, with every line on a monospace grid](screenshots/terminal.png)
+
+### Tables
+
+![The table header styles in the Classic and Terminal text styles](screenshots/tables.png)
+
+### Callouts
+
+![The five callout styles, plus one with colors from the palette](screenshots/callouts.png)
+
+### Checkboxes
+
+![All the custom checkbox states with their markers](screenshots/checkboxes.png)
 
 ## Upgrading
 
@@ -99,7 +128,7 @@ Options that have no effect with your current choices are hidden from the panel.
 > Syntax: `> [!WARNING]`
 
 > [!CAUTION] Caution
-> Proceed carefully. A wrong action here may cause data loss or major errors.
+> Proceed carefully. A mistake here may cause data loss or major errors.
 > Syntax: `> [!CAUTION]`
 
 > [!ABSTRACT] Summary
@@ -119,7 +148,7 @@ Options that have no effect with your current choices are hidden from the panel.
 > Syntax: `> [!SUCCESS]`
 
 > [!QUESTION] Question
-> Open question highlighted as such.
+> Highlights an open question.
 > Syntax: `> [!QUESTION]`
 
 > [!FAILURE] Failure
@@ -136,12 +165,12 @@ Options that have no effect with your current choices are hidden from the panel.
 
 > [!EXAMPLE] Example
 > 1. Start with `> [!TYPE]`
-> 2. Add content on following lines.
+> 2. Add content on the following lines.
 > Syntax: `> [!EXAMPLE]`
 
 #### Collapsible callout
 
-Add a `-` after the type to make it collapsed by default.
+Add a `-` after the type to collapse it by default.
 
 > [!TIP]- Click to expand
 > Hidden until clicked. Good for long details or exercise solutions.
@@ -162,7 +191,7 @@ Add a `-` after the type to make it collapsed by default.
 - [/] In progress `[/]`
 
 #### Ideas & creativity
-- [*] Brilliant idea / favourite `[*]`
+- [*] Brilliant idea / favorite `[*]`
 - [l] Insight / lightbulb `[l]`
 - [B] Brainstorming `[B]`
 - [Y] Reflection / thought `[Y]`
@@ -194,7 +223,7 @@ Add a `-` after the type to make it collapsed by default.
 - [m] Place / map `[m]`
 
 #### Misc
-- [p] Pin / fixed `[p]`
+- [p] Pin / pinned `[p]`
 - [d] To delete / trash `[d]`
 - [C] Recycle / review `[C]`
 - [E] External link / web `[E]`
@@ -215,7 +244,7 @@ Add a `-` after the type to make it collapsed by default.
 
 ## Author
 
-**Ing. Roberto Bissanti** — aerospace engineer applied to renewable energy innovation (vertical-axis wind turbines, small wind systems, shape-memory alloys), based in Palermo, Sicily. Also a software developer for the cases the spreadsheet can't reach.
+**Ing. Roberto Bissanti** — aerospace engineer working on renewable energy innovation (vertical-axis wind turbines, small wind systems, shape-memory alloys), based in Palermo, Sicily. Also a software developer for the cases the spreadsheet can't reach.
 
 Mac user since 1989 — old enough to remember when "dark mode" meant the screen was off. The eyes are no longer twenty, hence Synthwave Pro.
 
