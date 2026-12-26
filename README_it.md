@@ -23,6 +23,11 @@ Un tema retrowave per Obsidian, pensato per chi passa molte ore davanti allo sch
 - **Gli effetti si accendono solo se vuoi.** Niente lampeggia o brilla finché non lo attivi.
 - **Pensato per chi programma.** Titoli monospace, prefissi `#` facoltativi, blocchi di codice con bordo neon, barra di stato in monospace.
 
+## Novità della 1.3.4
+
+- Le icone dei checkbox si leggono meglio: scure sui colori chiari, bianche su quelli scuri. Vale per tutte le palette e per i colori personalizzati.
+- I marcatori senza un'icona propria mostrano la spunta anche in Live Preview.
+
 ## Novità della 1.3.3
 
 - I checkbox personalizzati mostrano colore e icona anche in modalità lettura, non solo in Live Preview.
