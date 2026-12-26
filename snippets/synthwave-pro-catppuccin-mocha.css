@@ -1,0 +1,169 @@
+/* Synthwave Pro palette: Catppuccin Mocha
+   Recolors Obsidian on top of the theme you already use.
+   Dark and light versions included, light is Catppuccin Latte.
+
+   Install: copy this file into <vault>/.obsidian/snippets/, then turn it on
+   in Settings > Appearance > CSS snippets. Use one palette at a time.
+
+   To change a color, edit the values in the first two blocks.
+   https://github.com/robertobissanti/obsidian-synthwave-pro (MIT License)
+   Colors: https://github.com/catppuccin/catppuccin (MIT License)
+*/
+
+/* ":not(#swpal)" only raises priority, so the palette wins over the theme. */
+body.theme-dark:not(#swpal) {
+  --swpal-bg-0: #11111b;
+  --swpal-bg-1: #1e1e2e;
+  --swpal-bg-2: #181825;
+  --swpal-bg-3: #313244;
+  --swpal-line: #45475a;
+  --swpal-text: #cdd6f4;
+  --swpal-muted: #a6adc8;
+  --swpal-faint: #6c7086;
+  --swpal-accent-1: #cba6f7;
+  --swpal-accent-2: #89b4fa;
+  --swpal-accent-3: #f5c2e7;
+  --swpal-accent-4: #f9e2af;
+  --swpal-success: #a6e3a1;
+  --swpal-warning: #fab387;
+  --swpal-error: #f38ba8;
+
+  /* same colors, in the formats some themes need */
+  --accent-h: 267;
+  --accent-s: 84%;
+  --accent-l: 81%;
+  --color-red-rgb: 243, 139, 168;
+  --color-orange-rgb: 250, 179, 135;
+  --color-yellow-rgb: 249, 226, 175;
+  --color-green-rgb: 166, 227, 161;
+  --color-cyan-rgb: 137, 180, 250;
+  --color-blue-rgb: 137, 180, 250;
+  --color-purple-rgb: 203, 166, 247;
+  --color-pink-rgb: 245, 194, 231;
+}
+
+body.theme-light:not(#swpal) {
+  --swpal-bg-0: #dce0e8;
+  --swpal-bg-1: #eff1f5;
+  --swpal-bg-2: #e6e9ef;
+  --swpal-bg-3: #ccd0da;
+  --swpal-line: #bcc0cc;
+  --swpal-text: #4c4f69;
+  --swpal-muted: #6c6f85;
+  --swpal-faint: #9ca0b0;
+  --swpal-accent-1: #8839ef;
+  --swpal-accent-2: #1e66f5;
+  --swpal-accent-3: #ea76cb;
+  --swpal-accent-4: #df8e1d;
+  --swpal-success: #40a02b;
+  --swpal-warning: #fe640b;
+  --swpal-error: #d20f39;
+
+  /* same colors, in the formats some themes need */
+  --accent-h: 266;
+  --accent-s: 85%;
+  --accent-l: 58%;
+  --color-red-rgb: 210, 15, 57;
+  --color-orange-rgb: 254, 100, 11;
+  --color-yellow-rgb: 223, 142, 29;
+  --color-green-rgb: 64, 160, 43;
+  --color-cyan-rgb: 30, 102, 245;
+  --color-blue-rgb: 30, 102, 245;
+  --color-purple-rgb: 136, 57, 239;
+  --color-pink-rgb: 234, 118, 203;
+}
+
+body:is(.theme-dark, .theme-light):not(#swpal) {
+  /* Base scale */
+  --color-base-00: var(--swpal-bg-1);
+  --color-base-05: var(--swpal-bg-1);
+  --color-base-10: var(--swpal-bg-2);
+  --color-base-20: var(--swpal-bg-2);
+  --color-base-25: var(--swpal-bg-3);
+  --color-base-30: var(--swpal-line);
+  --color-base-35: var(--swpal-line);
+  --color-base-40: var(--swpal-faint);
+  --color-base-50: var(--swpal-faint);
+  --color-base-60: var(--swpal-muted);
+  --color-base-70: var(--swpal-muted);
+  --color-base-100: var(--swpal-text);
+
+  /* Named colors */
+  --color-red: var(--swpal-error);
+  --color-orange: var(--swpal-warning);
+  --color-yellow: var(--swpal-accent-4);
+  --color-green: var(--swpal-success);
+  --color-cyan: var(--swpal-accent-2);
+  --color-blue: var(--swpal-accent-2);
+  --color-purple: var(--swpal-accent-1);
+  --color-pink: var(--swpal-accent-3);
+  --color-accent: var(--swpal-accent-1);
+  --color-accent-1: var(--swpal-accent-1);
+  --color-accent-2: var(--swpal-accent-2);
+
+  /* Backgrounds and borders */
+  --background-primary: var(--swpal-bg-1);
+  --background-primary-alt: var(--swpal-bg-2);
+  --background-secondary: var(--swpal-bg-2);
+  --background-secondary-alt: var(--swpal-bg-0);
+  --background-modifier-border: var(--swpal-line);
+  --background-modifier-border-hover: var(--swpal-accent-3);
+  --background-modifier-border-focus: var(--swpal-accent-1);
+  --background-modifier-hover: var(--swpal-bg-3);
+  --background-modifier-active-hover: var(--swpal-bg-3);
+  --background-modifier-form-field: var(--swpal-bg-0);
+  --background-modifier-success: color-mix(in srgb, var(--swpal-success) 25%, transparent);
+  --background-modifier-error: color-mix(in srgb, var(--swpal-error) 25%, transparent);
+
+  /* Text */
+  --text-normal: var(--swpal-text);
+  --text-muted: var(--swpal-muted);
+  --text-faint: var(--swpal-faint);
+  --text-accent: var(--swpal-accent-1);
+  --text-accent-hover: var(--swpal-accent-2);
+  --text-on-accent: var(--swpal-bg-0);
+  --text-error: var(--swpal-error);
+  --text-warning: var(--swpal-warning);
+  --text-success: var(--swpal-success);
+  --text-highlight-bg: color-mix(in srgb, var(--swpal-accent-4) 35%, transparent);
+  --text-highlight-fg: var(--swpal-text);
+  --text-selection: color-mix(in srgb, var(--swpal-accent-1) 30%, transparent);
+  --caret-color: var(--swpal-accent-1);
+
+  /* Controls */
+  --interactive-normal: var(--swpal-bg-2);
+  --interactive-hover: var(--swpal-bg-3);
+  --interactive-accent: var(--swpal-accent-1);
+  --interactive-accent-hover: var(--swpal-accent-2);
+
+  /* Headings, links and tags */
+  --h1-color: var(--swpal-accent-1);
+  --h2-color: var(--swpal-accent-2);
+  --h3-color: var(--swpal-accent-3);
+  --h4-color: var(--swpal-accent-4);
+  --h5-color: var(--swpal-text);
+  --h6-color: var(--swpal-muted);
+  --link-color: var(--swpal-accent-2);
+  --link-color-hover: var(--swpal-accent-1);
+  --link-external-color: var(--swpal-accent-2);
+  --link-external-color-hover: var(--swpal-accent-1);
+  --link-unresolved-color: var(--swpal-accent-3);
+  --tag-color: var(--swpal-accent-3);
+  --tag-background: color-mix(in srgb, var(--swpal-accent-3) 18%, transparent);
+  --blockquote-border-color: var(--swpal-accent-3);
+  --hr-color: var(--swpal-line);
+
+  /* Code */
+  --code-background: var(--swpal-bg-0);
+  --code-normal: var(--swpal-text);
+  --code-comment: var(--swpal-faint);
+  --code-keyword: var(--swpal-accent-1);
+  --code-function: var(--swpal-accent-2);
+  --code-property: var(--swpal-accent-3);
+  --code-string: var(--swpal-accent-4);
+  --code-value: var(--swpal-success);
+  --code-operator: var(--swpal-accent-2);
+  --code-tag: var(--swpal-accent-1);
+  --code-important: var(--swpal-error);
+  --code-punctuation: var(--swpal-muted);
+}

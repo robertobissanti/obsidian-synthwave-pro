@@ -74,6 +74,27 @@ Le opzioni che non hanno effetto con le scelte correnti vengono nascoste dal pan
 - **Quaderno da terminale:** stile di testo Terminal, titoli Compact, tabelle Dashed terminal.
 - **Retrowave al massimo:** `Synthwave` con griglia e glow accesi (occhio al mal di testa dopo un'ora).
 
+## Usare le palette con un altro tema
+
+Se vuoi questi colori ma preferisci tenere il tuo tema, usa uno snippet CSS. Ogni file contiene una palette, in versione scura e chiara, e non richiede né Synthwave Pro né Style Settings.
+
+| Palette | Snippet |
+|---|---|
+| Synthwave | [synthwave-pro-synthwave.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-synthwave.css) |
+| Outrun | [synthwave-pro-outrun.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-outrun.css) |
+| Miami | [synthwave-pro-miami.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-miami.css) |
+| Tokyo Night | [synthwave-pro-tokyo-night.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-tokyo-night.css) |
+| Soft Reading | [synthwave-pro-soft-reading.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-soft-reading.css) |
+| Catppuccin Frappé | [synthwave-pro-catppuccin-frappe.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-catppuccin-frappe.css) |
+| Catppuccin Macchiato | [synthwave-pro-catppuccin-macchiato.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-catppuccin-macchiato.css) |
+| Catppuccin Mocha | [synthwave-pro-catppuccin-mocha.css](https://github.com/robertobissanti/obsidian-synthwave-pro/blob/main/snippets/synthwave-pro-catppuccin-mocha.css) |
+
+1. Apri uno snippet dalla tabella e fai clic su **Download raw file**.
+2. In Obsidian apri Settings → Appearance → **CSS snippets**, fai clic sull'icona della cartella e sposta lì il file.
+3. Fai clic sull'icona di aggiornamento, poi attiva lo snippet. Usa una palette alla volta.
+
+Gli snippet cambiano solo i colori, non i font, gli stili dei callout o i checkbox. Le parti di un tema che usano colori fissi propri restano come sono. Finché è attivo, lo snippet prevale anche sui colori impostati per quel tema in Style Settings. Per ritoccare una palette, modifica i valori dei colori all'inizio del file.
+
 ## Galleria
 
 ### Palette
@@ -271,6 +292,11 @@ Issue, idee e PR sono benvenute su [github.com/robertobissanti/obsidian-synthwav
 - Icone **[Lucide](https://lucide.dev)** (licenza ISC) — usate per i glifi dei checkbox personalizzati.
 
 ## Novità delle versioni
+
+### 1.3.5
+
+- Nuovi [snippet delle palette](#usare-le-palette-con-un-altro-tema): usa i colori di Synthwave Pro sopra un altro tema.
+- Su mobile, la riga attiva nel selettore dei pannelli della barra laterale (File, Cerca e così via) non ha più un riquadro squadrato dietro quello arrotondato.
 
 ### 1.3.4
 

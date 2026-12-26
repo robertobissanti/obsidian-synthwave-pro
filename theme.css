@@ -1783,7 +1783,8 @@ li[data-task="x"], li[data-task="X"], li[data-task="-"] {
 /* =========================================================
    8. UI CHROME — title bar, ribbon, tabs
    ========================================================= */
-.workspace-tab-header.is-active {
+/* Only real tabs: the mobile sidebar switcher reuses .workspace-tab-header */
+.workspace-tab-header-container .workspace-tab-header.is-active {
   background: var(--swp-bg-1);
 }
 .workspace-tab-header.is-active::before {
