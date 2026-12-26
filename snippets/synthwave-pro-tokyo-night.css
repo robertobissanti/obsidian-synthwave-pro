@@ -1,0 +1,168 @@
+/* Synthwave Pro palette: Tokyo Night
+   Recolors Obsidian on top of the theme you already use.
+   Dark and light versions included.
+
+   Install: copy this file into <vault>/.obsidian/snippets/, then turn it on
+   in Settings > Appearance > CSS snippets. Use one palette at a time.
+
+   To change a color, edit the values in the first two blocks.
+   https://github.com/robertobissanti/obsidian-synthwave-pro (MIT License)
+*/
+
+/* ":not(#swpal)" only raises priority, so the palette wins over the theme. */
+body.theme-dark:not(#swpal) {
+  --swpal-bg-0: #16161e;
+  --swpal-bg-1: #1a1b26;
+  --swpal-bg-2: #1f2030;
+  --swpal-bg-3: #292e42;
+  --swpal-line: #3b4261;
+  --swpal-text: #c0caf5;
+  --swpal-muted: #8089b3;
+  --swpal-faint: #565f89;
+  --swpal-accent-1: #bb9af7;
+  --swpal-accent-2: #7aa2f7;
+  --swpal-accent-3: #f7768e;
+  --swpal-accent-4: #e0af68;
+  --swpal-success: #9ece6a;
+  --swpal-warning: #e0af68;
+  --swpal-error: #f7768e;
+
+  /* same colors, in the formats some themes need */
+  --accent-h: 261;
+  --accent-s: 85%;
+  --accent-l: 79%;
+  --color-red-rgb: 247, 118, 142;
+  --color-orange-rgb: 224, 175, 104;
+  --color-yellow-rgb: 224, 175, 104;
+  --color-green-rgb: 158, 206, 106;
+  --color-cyan-rgb: 122, 162, 247;
+  --color-blue-rgb: 122, 162, 247;
+  --color-purple-rgb: 187, 154, 247;
+  --color-pink-rgb: 247, 118, 142;
+}
+
+body.theme-light:not(#swpal) {
+  --swpal-bg-0: #e9eaf0;
+  --swpal-bg-1: #f5f6fa;
+  --swpal-bg-2: #eceef5;
+  --swpal-bg-3: #dde1ec;
+  --swpal-line: #c8cdde;
+  --swpal-text: #1a1d2e;
+  --swpal-muted: #4f566e;
+  --swpal-faint: #868fa8;
+  --swpal-accent-1: #6b3fc8;
+  --swpal-accent-2: #2e5fc8;
+  --swpal-accent-3: #c2364e;
+  --swpal-accent-4: #a06800;
+  --swpal-success: #4a7e1f;
+  --swpal-warning: #a06800;
+  --swpal-error: #c2364e;
+
+  /* same colors, in the formats some themes need */
+  --accent-h: 259;
+  --accent-s: 55%;
+  --accent-l: 52%;
+  --color-red-rgb: 194, 54, 78;
+  --color-orange-rgb: 160, 104, 0;
+  --color-yellow-rgb: 160, 104, 0;
+  --color-green-rgb: 74, 126, 31;
+  --color-cyan-rgb: 46, 95, 200;
+  --color-blue-rgb: 46, 95, 200;
+  --color-purple-rgb: 107, 63, 200;
+  --color-pink-rgb: 194, 54, 78;
+}
+
+body:is(.theme-dark, .theme-light):not(#swpal) {
+  /* Base scale */
+  --color-base-00: var(--swpal-bg-1);
+  --color-base-05: var(--swpal-bg-1);
+  --color-base-10: var(--swpal-bg-2);
+  --color-base-20: var(--swpal-bg-2);
+  --color-base-25: var(--swpal-bg-3);
+  --color-base-30: var(--swpal-line);
+  --color-base-35: var(--swpal-line);
+  --color-base-40: var(--swpal-faint);
+  --color-base-50: var(--swpal-faint);
+  --color-base-60: var(--swpal-muted);
+  --color-base-70: var(--swpal-muted);
+  --color-base-100: var(--swpal-text);
+
+  /* Named colors */
+  --color-red: var(--swpal-error);
+  --color-orange: var(--swpal-warning);
+  --color-yellow: var(--swpal-accent-4);
+  --color-green: var(--swpal-success);
+  --color-cyan: var(--swpal-accent-2);
+  --color-blue: var(--swpal-accent-2);
+  --color-purple: var(--swpal-accent-1);
+  --color-pink: var(--swpal-accent-3);
+  --color-accent: var(--swpal-accent-1);
+  --color-accent-1: var(--swpal-accent-1);
+  --color-accent-2: var(--swpal-accent-2);
+
+  /* Backgrounds and borders */
+  --background-primary: var(--swpal-bg-1);
+  --background-primary-alt: var(--swpal-bg-2);
+  --background-secondary: var(--swpal-bg-2);
+  --background-secondary-alt: var(--swpal-bg-0);
+  --background-modifier-border: var(--swpal-line);
+  --background-modifier-border-hover: var(--swpal-accent-3);
+  --background-modifier-border-focus: var(--swpal-accent-1);
+  --background-modifier-hover: var(--swpal-bg-3);
+  --background-modifier-active-hover: var(--swpal-bg-3);
+  --background-modifier-form-field: var(--swpal-bg-0);
+  --background-modifier-success: color-mix(in srgb, var(--swpal-success) 25%, transparent);
+  --background-modifier-error: color-mix(in srgb, var(--swpal-error) 25%, transparent);
+
+  /* Text */
+  --text-normal: var(--swpal-text);
+  --text-muted: var(--swpal-muted);
+  --text-faint: var(--swpal-faint);
+  --text-accent: var(--swpal-accent-1);
+  --text-accent-hover: var(--swpal-accent-2);
+  --text-on-accent: var(--swpal-bg-0);
+  --text-error: var(--swpal-error);
+  --text-warning: var(--swpal-warning);
+  --text-success: var(--swpal-success);
+  --text-highlight-bg: color-mix(in srgb, var(--swpal-accent-4) 35%, transparent);
+  --text-highlight-fg: var(--swpal-text);
+  --text-selection: color-mix(in srgb, var(--swpal-accent-1) 30%, transparent);
+  --caret-color: var(--swpal-accent-1);
+
+  /* Controls */
+  --interactive-normal: var(--swpal-bg-2);
+  --interactive-hover: var(--swpal-bg-3);
+  --interactive-accent: var(--swpal-accent-1);
+  --interactive-accent-hover: var(--swpal-accent-2);
+
+  /* Headings, links and tags */
+  --h1-color: var(--swpal-accent-1);
+  --h2-color: var(--swpal-accent-2);
+  --h3-color: var(--swpal-accent-3);
+  --h4-color: var(--swpal-accent-4);
+  --h5-color: var(--swpal-text);
+  --h6-color: var(--swpal-muted);
+  --link-color: var(--swpal-accent-2);
+  --link-color-hover: var(--swpal-accent-1);
+  --link-external-color: var(--swpal-accent-2);
+  --link-external-color-hover: var(--swpal-accent-1);
+  --link-unresolved-color: var(--swpal-accent-3);
+  --tag-color: var(--swpal-accent-3);
+  --tag-background: color-mix(in srgb, var(--swpal-accent-3) 18%, transparent);
+  --blockquote-border-color: var(--swpal-accent-3);
+  --hr-color: var(--swpal-line);
+
+  /* Code */
+  --code-background: var(--swpal-bg-0);
+  --code-normal: var(--swpal-text);
+  --code-comment: var(--swpal-faint);
+  --code-keyword: var(--swpal-accent-1);
+  --code-function: var(--swpal-accent-2);
+  --code-property: var(--swpal-accent-3);
+  --code-string: var(--swpal-accent-4);
+  --code-value: var(--swpal-success);
+  --code-operator: var(--swpal-accent-2);
+  --code-tag: var(--swpal-accent-1);
+  --code-important: var(--swpal-error);
+  --code-punctuation: var(--swpal-muted);
+}
