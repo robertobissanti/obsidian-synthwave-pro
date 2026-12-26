@@ -11,10 +11,10 @@ Un tema retrowave per Obsidian, pensato per chi passa molte ore davanti allo sch
 - **8 palette**, tutte in versione scura e chiara: Synthwave, Outrun, Miami, Tokyo Night, Soft Reading e Catppuccin Frappé, Macchiato e Mocha (Latte in modalità chiara).
 - **Tre stili di testo**: Classic (titoli monospace), Clean (niente titoli monospace) e Terminal, dove ogni riga della nota sta su una griglia monospace fissa.
 - **Titoli compatti**: titoli grandi quanto il testo, con una banda colorata, per chi preferisce note dense.
-- **Stili per le intestazioni delle tabelle** (novità della 1.3.0): banda colorata, linea neon o terminale tratteggiato, con righe alternate e colore a scelta.
+- **Stili per le intestazioni delle tabelle**: banda colorata, linea neon o terminale tratteggiato, con righe alternate e colore a scelta.
 - **5 stili di callout** e circa **50 stati di checkbox** personalizzati con icone Lucide.
 - **Effetti retrò** (bagliore neon, griglia retrò, scanline CRT), tutti spenti di default.
-- **Tutto si regola** da [Style Settings](https://github.com/mgmeyers/obsidian-style-settings). Nessun font remoto e nessuna immagine remota: il tema funziona anche offline.
+- **Tutto si regola** da [Style Settings](https://github.com/community-archive/obsidian-style-settings). Nessun font remoto e nessuna immagine remota: il tema funziona anche offline.
 
 ## Filosofia
 
@@ -23,49 +23,36 @@ Un tema retrowave per Obsidian, pensato per chi passa molte ore davanti allo sch
 - **Gli effetti si accendono solo se vuoi.** Niente lampeggia o brilla finché non lo attivi.
 - **Pensato per chi programma.** Titoli monospace, prefissi `#` facoltativi, blocchi di codice con bordo neon, barra di stato in monospace.
 
-## Novità della 1.3.4
-
-- Le icone dei checkbox si leggono meglio: scure sui colori chiari, bianche su quelli scuri. Vale per tutte le palette e per i colori personalizzati.
-- I marcatori senza un'icona propria mostrano la spunta anche in Live Preview.
-
-## Novità della 1.3.3
-
-- I checkbox personalizzati mostrano colore e icona anche in modalità lettura, non solo in Live Preview.
-
-## Novità della 1.3.2
-
-- I checkbox personalizzati hanno di nuovo un colore per ogni stato, invece di usare tutti l'accento principale.
-- I link hanno solo la sottolineatura tratteggiata, senza quella continua di Obsidian.
-- Con **Callouts → Colors from palette** attivo, anche le icone prendono il colore della palette.
-
-## Novità della 1.3.1
-
-- L'intestazione *Tinted band* delle tabelle ora copre tutte le colonne. Se preferivi la banda a colonne alterne, attiva **Style Settings → Tables → Alternating header columns**.
-- Con lo stile di testo Terminal, l'intestazione *Tinted band* ora ha anche il bordo superiore.
-- Descrizioni più chiare in Style Settings.
-- Nuova copertina e più schermate.
-
-## Novità della 1.3.0
-
-- Nuova sezione **Style Settings → Tables**:
-  - **Header style**: *Tinted band* (default), *Labels with neon line* o *Dashed terminal*.
-  - **Color**: il colore predefinito dello stile, uno dei quattro accenti della palette o un colore personalizzato.
-  - **Band intensity** per la banda colorata e **Zebra rows** per tutti gli stili.
-- Il contatore dei risultati di Dataview nell'intestazione cambia aspetto con lo stile: badge, `· 7` oppure `[7]`.
-- Con lo stile di testo Terminal le linee delle tabelle non aggiungono altezza, quindi la griglia delle righe resta allineata.
-- Nuova copertina e nuove immagini della galleria.
-
 ## Installazione
 
-1. Apri Settings → Appearance → Themes → **Manage**, cerca **Synthwave Pro**, poi fai clic su **Install and use**.
-2. Installa il plugin [Style Settings](https://github.com/mgmeyers/obsidian-style-settings).
-3. Apri Settings → Style Settings → **Synthwave Pro**.
+Apri Settings → Appearance → Themes → **Manage**, cerca **Synthwave Pro**, poi fai clic su **Install and use**.
+
+Per avere lo stesso aspetto delle schermate, installa anche i [font](#font). Per cambiare palette, font e stili serve il [plugin Style Settings](#personalizzare-con-style-settings).
 
 Installazione manuale: copia `manifest.json` e `theme.css` in `<vault>/.obsidian/themes/Synthwave Pro/`, poi scegli il tema in Settings → Appearance.
 
 **Requisiti:** Obsidian 1.13 o successivo (dalla 1.13 i colori dei callout hanno un formato diverso). Il tema usa `color-mix()`, che richiede un installer di Obsidian recente (Chromium 111 o successivo). Se i colori sembrano sbagliati, scarica l'ultimo installer da obsidian.md.
 
-## Style Settings
+### Font
+
+Il tema non include e non scarica font: usa quelli installati sul computer. Questi due sono gratuiti:
+
+| Font | Dove si usa | Download |
+|---|---|---|
+| **JetBrains Mono** | Titoli, codice, barra di stato e tutto il testo nello stile Terminal | [jetbrains.com/lp/mono](https://www.jetbrains.com/lp/mono/) |
+| **Inter** | Testo e interfaccia | [rsms.me/inter](https://rsms.me/inter/) |
+
+Scarica i font, installali nel sistema e riavvia Obsidian. Se mancano, il tema usa font simili già presenti sul computer.
+
+Per usare altri font, cambia **Text font** e **Monospace font** in Style Settings → Typography.
+
+## Personalizzare con Style Settings
+
+Il tema funziona anche da solo, ma le sue opzioni compaiono solo con il plugin gratuito [Style Settings](https://github.com/community-archive/obsidian-style-settings):
+
+1. Apri Settings → **Community plugins**. Se richiesto, fai clic su **Turn on community plugins**.
+2. Fai clic su **Browse**, cerca **Style Settings**, poi fai clic su **Install** e su **Enable**.
+3. Apri Settings → **Style Settings** → **Synthwave Pro**. Le modifiche si applicano subito.
 
 | Sezione | Opzioni |
 |---|---|
@@ -282,3 +269,37 @@ Issue, idee e PR sono benvenute su [github.com/robertobissanti/obsidian-synthwav
 ### Asset di terze parti
 
 - Icone **[Lucide](https://lucide.dev)** (licenza ISC) — usate per i glifi dei checkbox personalizzati.
+
+## Novità delle versioni
+
+### 1.3.4
+
+- Le icone dei checkbox si leggono meglio: scure sui colori chiari, bianche su quelli scuri. Vale per tutte le palette e per i colori personalizzati.
+- I marcatori senza un'icona propria mostrano la spunta anche in Live Preview.
+
+### 1.3.3
+
+- I checkbox personalizzati mostrano colore e icona anche in modalità lettura, non solo in Live Preview.
+
+### 1.3.2
+
+- I checkbox personalizzati hanno di nuovo un colore per ogni stato, invece di usare tutti l'accento principale.
+- I link hanno solo la sottolineatura tratteggiata, senza quella continua di Obsidian.
+- Con **Callouts → Colors from palette** attivo, anche le icone prendono il colore della palette.
+
+### 1.3.1
+
+- L'intestazione *Tinted band* delle tabelle ora copre tutte le colonne. Se preferivi la banda a colonne alterne, attiva **Style Settings → Tables → Alternating header columns**.
+- Con lo stile di testo Terminal, l'intestazione *Tinted band* ora ha anche il bordo superiore.
+- Descrizioni più chiare in Style Settings.
+- Nuova copertina e più schermate.
+
+### 1.3.0
+
+- Nuova sezione **Style Settings → Tables**:
+  - **Header style**: *Tinted band* (default), *Labels with neon line* o *Dashed terminal*.
+  - **Color**: il colore predefinito dello stile, uno dei quattro accenti della palette o un colore personalizzato.
+  - **Band intensity** per la banda colorata e **Zebra rows** per tutti gli stili.
+- Il contatore dei risultati di Dataview nell'intestazione cambia aspetto con lo stile: badge, `· 7` oppure `[7]`.
+- Con lo stile di testo Terminal le linee delle tabelle non aggiungono altezza, quindi la griglia delle righe resta allineata.
+- Nuova copertina e nuove immagini della galleria.
