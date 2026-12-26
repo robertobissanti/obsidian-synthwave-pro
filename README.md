@@ -23,6 +23,10 @@ A retrowave theme for Obsidian, tuned for long hours at the screen: deep indigo 
 - **Effects are opt-in.** Nothing blinks or glows unless you turn it on.
 - **Built for programmers.** Monospace headings, optional `#` prefixes, code blocks with a neon edge, a monospace status bar.
 
+## What's new in 1.3.3
+
+- Custom checkboxes show their color and icon in reading view too, not only in Live Preview.
+
 ## What's new in 1.3.2
 
 - Custom checkboxes show a color for each state again, instead of all using the main accent.
