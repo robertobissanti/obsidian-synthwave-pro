@@ -11,10 +11,10 @@ A retrowave theme for Obsidian, tuned for long hours at the screen: deep indigo 
 - **8 palettes**, each in dark and light: Synthwave, Outrun, Miami, Tokyo Night, Soft Reading and Catppuccin Frappé, Macchiato and Mocha (Latte in light mode).
 - **Three text styles**: Classic (monospace headings), Clean (no monospace headings) and Terminal, where every line of a note sits on a fixed monospace grid.
 - **Compact headings**: text-size headings with a colored band, if you prefer dense notes.
-- **Table header styles** (new in 1.3.0): tinted band, labels with neon line or dashed terminal, with optional zebra rows and a choice of colors.
+- **Table header styles**: tinted band, labels with neon line or dashed terminal, with optional zebra rows and a choice of colors.
 - **5 callout styles** and about **50 custom checkbox states** with Lucide icons.
 - **Retro effects** (neon glow, retro grid, CRT scanlines), all off by default.
-- **Everything is a setting** in [Style Settings](https://github.com/mgmeyers/obsidian-style-settings). No remote fonts or images: the theme works offline.
+- **Everything is a setting** in [Style Settings](https://github.com/community-archive/obsidian-style-settings). No remote fonts or images: the theme works offline.
 
 ## Philosophy
 
@@ -23,49 +23,36 @@ A retrowave theme for Obsidian, tuned for long hours at the screen: deep indigo 
 - **Effects are opt-in.** Nothing blinks or glows unless you turn it on.
 - **Built for programmers.** Monospace headings, optional `#` prefixes, code blocks with a neon edge, a monospace status bar.
 
-## What's new in 1.3.4
-
-- Checkbox icons are easier to read: dark on light colors, white on dark ones. This works with every palette and with custom colors.
-- Markers without their own icon show a check in Live Preview too.
-
-## What's new in 1.3.3
-
-- Custom checkboxes show their color and icon in reading view too, not only in Live Preview.
-
-## What's new in 1.3.2
-
-- Custom checkboxes show a color for each state again, instead of all using the main accent.
-- Links have only the dashed underline, without Obsidian's solid one on top.
-- With **Callouts → Colors from palette** on, icons take the palette color too.
-
-## What's new in 1.3.1
-
-- The *Tinted band* table header now covers every column. If you liked the band on every other column, turn on **Style Settings → Tables → Alternating header columns**.
-- In the Terminal text style, the *Tinted band* header now has its top border.
-- Clearer descriptions in Style Settings.
-- New cover and more screenshots.
-
-## What's new in 1.3.0
-
-- New **Style Settings → Tables** section:
-  - **Header style**: *Tinted band* (default), *Labels with neon line* or *Dashed terminal*.
-  - **Color**: each style's default, one of the four palette accents, or a custom color.
-  - **Band intensity** for the tinted band, and **Zebra rows** for every style.
-- The Dataview result count in table headers is restyled to match: a badge, `· 7` or `[7]`.
-- In the Terminal text style, table borders are drawn without adding height, so the line grid stays aligned.
-- New cover and gallery screenshots.
-
 ## Installation
 
-1. Open Settings → Appearance → Themes → **Manage**, search for **Synthwave Pro**, then click **Install and use**.
-2. Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
-3. Open Settings → Style Settings → **Synthwave Pro**.
+Open Settings → Appearance → Themes → **Manage**, search for **Synthwave Pro**, then click **Install and use**.
+
+To get the look in the screenshots, also install the [fonts](#fonts). To change palette, fonts and styles, you need the [Style Settings plugin](#customizing-with-style-settings).
 
 Manual install: copy `manifest.json` and `theme.css` into `<vault>/.obsidian/themes/Synthwave Pro/`, then pick the theme in Settings → Appearance.
 
 **Requirements:** Obsidian 1.13 or newer (callout colors changed format in 1.13). The theme uses `color-mix()`, which needs a recent Obsidian installer (Chromium 111 or newer). If colors look wrong, download the latest installer from obsidian.md.
 
-## Style Settings
+### Fonts
+
+The theme doesn't include or download any fonts: it uses the ones installed on your computer. Both of these are free:
+
+| Font | Used for | Download |
+|---|---|---|
+| **JetBrains Mono** | Headings, code, status bar and all text in the Terminal style | [jetbrains.com/lp/mono](https://www.jetbrains.com/lp/mono/) |
+| **Inter** | Body text and interface | [rsms.me/inter](https://rsms.me/inter/) |
+
+Download the fonts, install them on your system, then restart Obsidian. Without them, the theme uses similar fonts already on your computer.
+
+To use other fonts, change **Text font** and **Monospace font** in Style Settings → Typography.
+
+## Customizing with Style Settings
+
+The theme works on its own, but its options appear only with the free [Style Settings](https://github.com/community-archive/obsidian-style-settings) plugin:
+
+1. Open Settings → **Community plugins**. If asked, click **Turn on community plugins**.
+2. Click **Browse**, search for **Style Settings**, then click **Install** and **Enable**.
+3. Open Settings → **Style Settings** → **Synthwave Pro**. Changes apply right away.
 
 | Section | Options |
 |---|---|
@@ -282,3 +269,37 @@ Issues, ideas and PRs are welcome on [github.com/robertobissanti/obsidian-synthw
 ### Third-party assets
 
 - **[Lucide](https://lucide.dev)** icons (ISC License) — used for custom checkbox glyphs.
+
+## Changelog
+
+### 1.3.4
+
+- Checkbox icons are easier to read: dark on light colors, white on dark ones. This works with every palette and with custom colors.
+- Markers without their own icon show a check in Live Preview too.
+
+### 1.3.3
+
+- Custom checkboxes show their color and icon in reading view too, not only in Live Preview.
+
+### 1.3.2
+
+- Custom checkboxes show a color for each state again, instead of all using the main accent.
+- Links have only the dashed underline, without Obsidian's solid one on top.
+- With **Callouts → Colors from palette** on, icons take the palette color too.
+
+### 1.3.1
+
+- The *Tinted band* table header now covers every column. If you liked the band on every other column, turn on **Style Settings → Tables → Alternating header columns**.
+- In the Terminal text style, the *Tinted band* header now has its top border.
+- Clearer descriptions in Style Settings.
+- New cover and more screenshots.
+
+### 1.3.0
+
+- New **Style Settings → Tables** section:
+  - **Header style**: *Tinted band* (default), *Labels with neon line* or *Dashed terminal*.
+  - **Color**: each style's default, one of the four palette accents, or a custom color.
+  - **Band intensity** for the tinted band, and **Zebra rows** for every style.
+- The Dataview result count in table headers is restyled to match: a badge, `· 7` or `[7]`.
+- In the Terminal text style, table borders are drawn without adding height, so the line grid stays aligned.
+- New cover and gallery screenshots.
